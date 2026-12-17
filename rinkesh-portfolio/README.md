@@ -1,4 +1,14 @@
-# Rinkesh A C — Personal Portfolio
+# 🚀 Rinkesh's Portfolio
+
+Welcome to my personal portfolio!
+
+## 🌐 Visit My Live Portfolio
+
+### 👉 [CLICK HERE TO VIEW MY PORTFOLIO](https://rinkesh-portfolio.vercel.app/)
+
+Explore my skills, projects, achievements and experience.
+
+# Rinkesh A C — Personal Portfolio Desc
 
 A responsive React + Vite portfolio built around the information supplied by Rinkesh.
 
